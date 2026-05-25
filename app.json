@@ -20,6 +20,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-sharing",
+      "expo-splash-screen",
+      "expo-font",
+      "expo-asset",
+      "expo-sqlite",
+      "expo-status-bar"
+    ]
   }
 }
